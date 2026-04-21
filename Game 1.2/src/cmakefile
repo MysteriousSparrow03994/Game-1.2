@@ -1,0 +1,3 @@
+SRCS = src/main.cpp src/MENU.cpp src/PLAY.cpp src/OPTIONS.cpp \
+       src/components/Button.cpp src/components/Bounds.cpp \
+       src/components/Movement.cpp src/components/gameState.cpp
